@@ -61,6 +61,3 @@ Las instrucciones para levantar la interfaz están en la carpeta `frontend/`.
 ## Autor
 Eilin Carrillo estudiante de Ingeniería de Software LinkedIn:linkedin.com/in/eilin-alexandra-carrillo-quintero Correo: eilincarrillo06@gmail.com
 
-Tu Nombre — estudiante de Ingeniería de Software
-LinkedIn: linkedin.com/in/tu-perfil
-Correo: tu-correo@ejemplo.com
